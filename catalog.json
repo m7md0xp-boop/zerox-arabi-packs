@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-18T10:22:46+00:00",
+  "games": [
+    {
+      "id": "baptiste",
+      "name": "Baptiste Demo",
+      "steamAppId": "2922270",
+      "steamFolder": "Baptiste Demo",
+      "checkPath": "Baptiste.exe",
+      "engine": "Unreal",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": null,
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/baptiste-1.0/baptiste-1.0.zip",
+        "sha256": "ca8fe7ff3912d0d0a381663ddc5d6206768ed546f0a0c2d5cf4df7aff2a36987",
+        "size": 7751506
+      },
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "beellionaire",
+      "name": "Beellionaire Idle",
+      "steamAppId": "4970630",
+      "steamFolder": "Beellionaire Idle",
+      "checkPath": "Bee-llionaire Idle.exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "27264690",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/beellionaire-1.0/beellionaire-1.0.zip",
+        "sha256": "b486f31971ef30ff86642839fc8dcf939f909025ab14d5db1187650ec7af84ac",
+        "size": 76966
+      },
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "fleshbound",
+      "name": "Fleshbound",
+      "steamAppId": "3356440",
+      "steamFolder": "Fleshbound",
+      "checkPath": "FLESHBOUND.exe",
+      "engine": "Unreal",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "26629728",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/fleshbound-1.0/fleshbound-1.0.zip",
+        "sha256": "b5b522fbee482ff000e4f6dfba993009eedfcaadaa38197937630b8974fe2246",
+        "size": 34078477
+      },
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "flick",
+      "name": "Flick",
+      "steamAppId": "4450660",
+      "steamFolder": "Flick",
+      "checkPath": "Flick.exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": null,
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/flick-1.0/flick-1.0.zip",
+        "sha256": "36d45df1cdc7f462e49f16a45540c1d3e58ec145df71e85c9757a3bf81805b82",
+        "size": 38838
+      },
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "leaf",
+      "name": "Leaf it Alone",
+      "steamAppId": "3981100",
+      "steamFolder": "Leaf it Alone",
+      "checkPath": "Leaf it Alone.exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "26893186",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/leaf-1.0/leaf-1.0.zip",
+        "sha256": "cafd252f79e5551da26da8ef5abbf55fd70dde83ab75ee416e1483018631193b",
+        "size": 24707059
+      },
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "quadrillion",
+      "name": "Quadrillion Carrots",
+      "steamAppId": "5152560",
+      "steamFolder": "Quadrillion Carrots",
+      "checkPath": "Quadrillion_Carrots.exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": null,
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/quadrillion-1.0/quadrillion-1.0.zip",
+        "sha256": "9ca842d8be43d605791df0ef3b67cf3bdf1df37fb4ae17512b5f11baecb1bfcb",
+        "size": 304615
+      },
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "smile",
+      "name": "Smile and Work",
+      "steamAppId": "3916430",
+      "steamFolder": "Smile and work",
+      "checkPath": "771 Smile and Work.exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.1",
+      "testedBuildId": null,
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/smile-1.1/smile-1.1.zip",
+        "sha256": "8fad2d13348be57b3489e3685db5c4f772a65fbf71bd2d50a658c38c8555abbf",
+        "size": 20669
+      },
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "still",
+      "name": "Still With Me",
+      "steamAppId": "4670120",
+      "steamFolder": "Still With Me",
+      "checkPath": "StillWithMe.exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": null,
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/still-1.0/still-1.0.zip",
+        "sha256": "2311a15cd498280cbb1787ca5b6a5340b7c462b7b239cabc3bd6901654e0c2e3",
+        "size": 13239
+      },
+      "updatedAt": "2026-12-18"
+    }
+  ]
+}
