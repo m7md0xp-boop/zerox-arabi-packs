@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T10:22:46+00:00",
+  "generatedAt": "2026-12-18T11:18:55+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -63,13 +63,13 @@
       "steamFolder": "Flick",
       "checkPath": "Flick.exe",
       "engine": "Unity",
-      "tier": "free",
+      "tier": "premium",
       "translator": "iZEROXP",
       "version": "1.0",
       "testedBuildId": null,
       "pack": {
-        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/flick-1.0/flick-1.0.zip",
-        "sha256": "36d45df1cdc7f462e49f16a45540c1d3e58ec145df71e85c9757a3bf81805b82",
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/flick-1.0.zip",
+        "sha256": "50f5d98a2ef2a3c60296837c71bf10945d23cfd66166e0a42dcb449c404d2f53",
         "size": 38838
       },
       "updatedAt": "2026-12-18"
