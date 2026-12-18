@@ -18,7 +18,8 @@
         "sha256": "ca8fe7ff3912d0d0a381663ddc5d6206768ed546f0a0c2d5cf4df7aff2a36987",
         "size": 7751506
       },
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-18",
+      "status": ""
     },
     {
       "id": "beellionaire",
@@ -36,7 +37,8 @@
         "sha256": "b486f31971ef30ff86642839fc8dcf939f909025ab14d5db1187650ec7af84ac",
         "size": 76966
       },
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-18",
+      "status": ""
     },
     {
       "id": "fleshbound",
@@ -54,7 +56,8 @@
         "sha256": "b5b522fbee482ff000e4f6dfba993009eedfcaadaa38197937630b8974fe2246",
         "size": 34078477
       },
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-18",
+      "status": ""
     },
     {
       "id": "flick",
@@ -72,7 +75,8 @@
         "sha256": "50f5d98a2ef2a3c60296837c71bf10945d23cfd66166e0a42dcb449c404d2f53",
         "size": 38838
       },
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-18",
+      "status": ""
     },
     {
       "id": "leaf",
@@ -90,7 +94,8 @@
         "sha256": "cafd252f79e5551da26da8ef5abbf55fd70dde83ab75ee416e1483018631193b",
         "size": 24707059
       },
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-18",
+      "status": ""
     },
     {
       "id": "quadrillion",
@@ -108,7 +113,8 @@
         "sha256": "9ca842d8be43d605791df0ef3b67cf3bdf1df37fb4ae17512b5f11baecb1bfcb",
         "size": 304615
       },
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-18",
+      "status": "updating"
     },
     {
       "id": "smile",
@@ -126,7 +132,8 @@
         "sha256": "8fad2d13348be57b3489e3685db5c4f772a65fbf71bd2d50a658c38c8555abbf",
         "size": 20669
       },
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-18",
+      "status": ""
     },
     {
       "id": "still",
@@ -144,7 +151,8 @@
         "sha256": "2311a15cd498280cbb1787ca5b6a5340b7c462b7b239cabc3bd6901654e0c2e3",
         "size": 13239
       },
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-18",
+      "status": ""
     }
   ]
 }
