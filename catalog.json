@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T15:47:03+00:00",
+  "generatedAt": "2026-12-18T18:04:05+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -93,6 +93,25 @@
         "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/leaf-1.0/leaf-1.0.zip",
         "sha256": "cafd252f79e5551da26da8ef5abbf55fd70dde83ab75ee416e1483018631193b",
         "size": 24707059
+      },
+      "updatedAt": "2026-12-18",
+      "status": ""
+    },
+    {
+      "id": "moon-sweepers",
+      "name": "Moon Sweepers",
+      "steamAppId": "5335510",
+      "steamFolder": "Moon Sweepers",
+      "checkPath": "D:\\Program Files\\Steam\\steamapps\\common\\Moon Sweepers\\MoonSweepers.exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "FS",
+      "version": "1.1",
+      "testedBuildId": "26317497",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/moon-sweepers-1.1/moon-sweepers-1.1.zip",
+        "sha256": "e2a46e303dccde309375e0b8ab004a5dc5890560eb36baec9bee87ea3a370278",
+        "size": 312555997
       },
       "updatedAt": "2026-12-18",
       "status": ""
