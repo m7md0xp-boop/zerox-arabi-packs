@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T19:59:05+00:00",
+  "generatedAt": "2026-12-18T23:12:25+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -114,6 +114,25 @@
         "size": 553724885
       },
       "updatedAt": "2026-12-18",
+      "status": ""
+    },
+    {
+      "id": "playrooms",
+      "name": "Playrooms",
+      "steamAppId": "5037510",
+      "steamFolder": "Playrooms",
+      "checkPath": "Playrooms.exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "27461344",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/playrooms-1.0/playrooms-1.0.zip",
+        "sha256": "a0fc5e018f1bf6952426dbd8013b1bf8c4521b2b6b7b3f34b46bb5fc99969212",
+        "size": 11973177
+      },
+      "updatedAt": "2026-12-19",
       "status": ""
     },
     {
