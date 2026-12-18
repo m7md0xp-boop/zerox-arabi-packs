@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T11:18:55+00:00",
+  "generatedAt": "2026-12-18T15:47:03+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -106,15 +106,15 @@
       "engine": "Unity",
       "tier": "free",
       "translator": "iZEROXP",
-      "version": "1.0",
-      "testedBuildId": null,
+      "version": "1.1",
+      "testedBuildId": "27483681",
       "pack": {
-        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/quadrillion-1.0/quadrillion-1.0.zip",
-        "sha256": "9ca842d8be43d605791df0ef3b67cf3bdf1df37fb4ae17512b5f11baecb1bfcb",
-        "size": 304615
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/quadrillion-1.1/quadrillion-1.1.zip",
+        "sha256": "8813767c5dcc1eb74473d2ea31d729864379d31cdd0b1be202c3b489bef37f52",
+        "size": 310287
       },
       "updatedAt": "2026-12-18",
-      "status": "updating"
+      "status": ""
     },
     {
       "id": "smile",
