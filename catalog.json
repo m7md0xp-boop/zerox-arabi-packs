@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T18:04:05+00:00",
+  "generatedAt": "2026-12-18T19:59:05+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -102,16 +102,16 @@
       "name": "Moon Sweepers",
       "steamAppId": "5335510",
       "steamFolder": "Moon Sweepers",
-      "checkPath": "D:\\Program Files\\Steam\\steamapps\\common\\Moon Sweepers\\MoonSweepers.exe",
+      "checkPath": "MoonSweepers.exe",
       "engine": "Unity",
       "tier": "free",
-      "translator": "FS",
-      "version": "1.1",
-      "testedBuildId": "26317497",
+      "translator": "FS · تعديل iZEROXP",
+      "version": "1.2",
+      "testedBuildId": "27503597",
       "pack": {
-        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/moon-sweepers-1.1/moon-sweepers-1.1.zip",
-        "sha256": "e2a46e303dccde309375e0b8ab004a5dc5890560eb36baec9bee87ea3a370278",
-        "size": 312555997
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/moon-sweepers-1.2/moon-sweepers-1.2.zip",
+        "sha256": "16b425b7951582db2820f0976d9fb9ec2351d4a173ce88d085564cd180db3ed6",
+        "size": 553724885
       },
       "updatedAt": "2026-12-18",
       "status": ""
