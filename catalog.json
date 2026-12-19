@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T09:23:33+00:00",
+  "generatedAt": "2026-12-19T10:52:22+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -96,6 +96,26 @@
       },
       "updatedAt": "2026-12-18",
       "status": ""
+    },
+    {
+      "id": "moldrise",
+      "name": "MOLDRISE",
+      "steamAppId": "4519130",
+      "steamFolder": "MOLDRISE",
+      "checkPath": "MOLDRISE.exe",
+      "engine": "Godot",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "25708103",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/moldrise-1.0/moldrise-1.0.zip",
+        "sha256": "17cfda70890f23574b83a92d65966e1e3f6c2373a681a0de969d78097796908e",
+        "size": 71108
+      },
+      "updatedAt": "2026-12-19",
+      "status": "",
+      "about": "اصعد! اصعد! اصعد! هذي الفكرة الوحيدة اللي باقية في راسك. عدوى بدت من قدمك وصارت الآن في راسك. قابل جيران غريبين، وقايض، واعرف أسرارهم. كل ما تموت ترجع والمبنى نفسه، بس أنت صرت تعرف أكثر. بعد التثبيت اختر «العربية» من إعدادات اللعبة."
     },
     {
       "id": "moon-sweepers",
@@ -287,7 +307,7 @@
       "name": "Moon Sweepers",
       "steamAppId": "5335510",
       "tier": "premium",
-      "version": "1.0",
+      "version": "1.1",
       "exe": "مود Moon Sweepers.exe",
       "testedBuildId": "27503597",
       "features": [
@@ -297,11 +317,11 @@
         "روبوتات خارقة ومضاعف البيع"
       ],
       "note": "",
-      "status": "updating",
+      "status": "",
       "pack": {
-        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-moon-sweepers-1.0.zip",
-        "sha256": "3bb31c5ca588763bcc8a1a9a3249cb79ced8cee220ee5a0133edb80da80d7303",
-        "size": 785488
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-moon-sweepers-1.1.zip",
+        "sha256": "03ed5da03fc6aa61412c8ed4c3aa050d3860b40ee1a85a185954796ef4de04a2",
+        "size": 785751
       },
       "updatedAt": "2026-12-19"
     },
@@ -332,20 +352,22 @@
       "name": "Quadrillion Carrots",
       "steamAppId": "5152560",
       "tier": "premium",
-      "version": "1.0",
+      "version": "1.1",
       "exe": "مود Quadrillion Carrots.exe",
       "testedBuildId": "27483681",
       "features": [
-        "تعديل الفلوس وتجميدها",
-        "بحث وتعديل أي رقم في اللعبة",
-        "نسخ احتياطي للحفظ"
+        "فلوس بأي رقم وتثبيتها",
+        "سعة جزر تختارها، ومفاتيح ونقاط خارقة",
+        "سرعة وقفز عالي وقفز في الهواء بدون حد",
+        "كل الأدوات أقوى وأسرع ومداها أوسع",
+        "روبوتات خارقة وصندوق أكبر"
       ],
-      "note": "شغّل اللعبة أول، وبعدها اضغط (الاتصال باللعبة) داخل المود",
+      "note": "شغّل اللعبة وادخل حفظك، والمود يتصل لحاله خلال ثواني",
       "status": "",
       "pack": {
-        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-quadrillion-1.0.zip",
-        "sha256": "e0b753e042aeb57e2b8758a7de69ca35ef1228872171702e11a667ef9458371f",
-        "size": 194317
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-quadrillion-1.1.zip",
+        "sha256": "e5573f0a030d7a29499f89167c9d477bd5c363b642d7384578551fa0ce77a478",
+        "size": 783648
       },
       "updatedAt": "2026-12-19"
     }
