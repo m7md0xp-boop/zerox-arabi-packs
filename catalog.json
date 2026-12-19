@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T23:12:25+00:00",
+  "generatedAt": "2026-12-19T09:23:33+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -191,6 +191,163 @@
       },
       "updatedAt": "2026-12-18",
       "status": ""
+    },
+    {
+      "id": "supraworld",
+      "name": "Supraworld",
+      "steamAppId": "1869290",
+      "steamFolder": "Supraworld",
+      "checkPath": "Supraworld.exe",
+      "engine": "Unreal",
+      "tier": "premium",
+      "translator": "FS · تعديل iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "26548629",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/supraworld-1.0.zip",
+        "sha256": "f788eb66cb8623697cd004b4f8a6cc3aa3a86fa8157458476a8a37c1c8f4bd64",
+        "size": 59051002
+      },
+      "updatedAt": "2026-12-19",
+      "status": ""
+    }
+  ],
+  "mods": [
+    {
+      "id": "raft",
+      "name": "Raft",
+      "steamAppId": "648800",
+      "tier": "free",
+      "version": "1.0",
+      "exe": "مود Raft.exe",
+      "testedBuildId": "22312909",
+      "features": [
+        "كل أغراض اللعبة بالعربي مع البحث",
+        "طيران وانتقال سريع",
+        "قائمة داخل اللعبة (F2)"
+      ],
+      "note": "سكّر اللعبة أول، وشغّل المود واضغط (تثبيت)، وبعدها شغّل اللعبة. يشتغل على نسخة اللعبة 1.1.01",
+      "status": "",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/mod-raft-1.0/mod-raft-1.0.zip",
+        "sha256": "413bcdf0d0e9008118fdae21a3997be561f7d84da81bce5f897c7aaf677569c7",
+        "size": 2153905
+      },
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "id": "supraworld",
+      "name": "Supraworld",
+      "steamAppId": "1869290",
+      "tier": "premium",
+      "version": "1.0",
+      "exe": "مود Supraworld.exe",
+      "testedBuildId": "26548629",
+      "features": [
+        "مال بأي رقم وتثبيته",
+        "سرعة، قفز عالي، وقفزات في الهواء",
+        "صحة ما تنقص وقوة خارقة",
+        "أدوات خارقة بدون انتظار"
+      ],
+      "note": "",
+      "status": "",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-supraworld-1.0.zip",
+        "sha256": "82c7f679e349ec4981d9cabf5754bed0730ac1c65eaf4ce44d1ed6dbc4d7218c",
+        "size": 779479
+      },
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "id": "playrooms",
+      "name": "Playrooms",
+      "steamAppId": "5037510",
+      "tier": "premium",
+      "version": "1.0",
+      "exe": "مود Playrooms.exe",
+      "testedBuildId": "27461344",
+      "features": [
+        "مال بأي رقم وتثبيته",
+        "سرعة وقفز وطاقة لا نهائية",
+        "سعة الشنطة وجمع فوري",
+        "توقيف الوقت وكشاف ما يفضى",
+        "روبوتات ومكانس خارقة"
+      ],
+      "note": "في حفظ جديد سلّم كرة وحدة أول عشان يشتغل المال",
+      "status": "",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-playrooms-1.0.zip",
+        "sha256": "8b2b7717086c6094123b13ea5f66feb83ee36ab11bd00e16b7431f97014f89cb",
+        "size": 781764
+      },
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "id": "moon-sweepers",
+      "name": "Moon Sweepers",
+      "steamAppId": "5335510",
+      "tier": "premium",
+      "version": "1.0",
+      "exe": "مود Moon Sweepers.exe",
+      "testedBuildId": "27503597",
+      "features": [
+        "فلوس بأي رقم وتثبيتها",
+        "طيران وسرعة وجت باك لا نهائي",
+        "مكنسة خارقة وسعة لا نهائية",
+        "روبوتات خارقة ومضاعف البيع"
+      ],
+      "note": "",
+      "status": "updating",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-moon-sweepers-1.0.zip",
+        "sha256": "3bb31c5ca588763bcc8a1a9a3249cb79ced8cee220ee5a0133edb80da80d7303",
+        "size": 785488
+      },
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "id": "leaf",
+      "name": "Leaf it Alone",
+      "steamAppId": "3981100",
+      "tier": "premium",
+      "version": "1.0",
+      "exe": "مود Leaf it Alone.exe",
+      "testedBuildId": "26893186",
+      "features": [
+        "فلوس بأي رقم وتثبيتها",
+        "طيران",
+        "قفز عالي"
+      ],
+      "note": "",
+      "status": "",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-leaf-1.0.zip",
+        "sha256": "c0688d6c289dd42a4ebcf6eba32f332f13eecc5c5d7577b281350aee5b4114b6",
+        "size": 776689
+      },
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "id": "quadrillion",
+      "name": "Quadrillion Carrots",
+      "steamAppId": "5152560",
+      "tier": "premium",
+      "version": "1.0",
+      "exe": "مود Quadrillion Carrots.exe",
+      "testedBuildId": "27483681",
+      "features": [
+        "تعديل الفلوس وتجميدها",
+        "بحث وتعديل أي رقم في اللعبة",
+        "نسخ احتياطي للحفظ"
+      ],
+      "note": "شغّل اللعبة أول، وبعدها اضغط (الاتصال باللعبة) داخل المود",
+      "status": "",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mod-quadrillion-1.0.zip",
+        "sha256": "e0b753e042aeb57e2b8758a7de69ca35ef1228872171702e11a667ef9458371f",
+        "size": 194317
+      },
+      "updatedAt": "2026-12-19"
     }
   ]
 }
