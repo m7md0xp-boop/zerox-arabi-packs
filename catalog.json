@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T15:07:58+00:00",
+  "generatedAt": "2026-12-21T15:09:26+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -340,12 +340,12 @@
       "engine": "Unreal",
       "tier": "free",
       "translator": "iZEROXP",
-      "version": "1.1",
+      "version": "1.2",
       "testedBuildId": "24403769",
       "pack": {
-        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/whos-at-the-door-1.1/whos-at-the-door-1.1.zip",
-        "sha256": "6f3dbb85760902eb23ea6c78f96f927aa8b68503d9fc9d5649c530af00255dc3",
-        "size": 2214739
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/whos-at-the-door-1.2/whos-at-the-door-1.2.zip",
+        "sha256": "5afe4052e8fe5b70fb195263802f6c8e3be462ae7ce77789161ea04f6a992338",
+        "size": 2214006
       },
       "updatedAt": "2026-12-21",
       "status": "",
