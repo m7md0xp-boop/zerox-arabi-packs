@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T14:52:54+00:00",
+  "generatedAt": "2026-12-21T15:07:28+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -320,12 +320,12 @@
       "engine": "Unity",
       "tier": "premium",
       "translator": "iZEROXP",
-      "version": "2.0",
+      "version": "2.1",
       "testedBuildId": "20322967",
       "pack": {
-        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mortuary-assistant-2.0.zip",
-        "sha256": "024e383c3e2a8d8f962667630cc96f7eee2c0893c0c235ec1a13af69425d51c5",
-        "size": 27550816
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mortuary-assistant-2.1.zip",
+        "sha256": "d93c7e90ba10151dd8bdd0012995b11629a3831057c921de3f0ef500377808cc",
+        "size": 27550891
       },
       "updatedAt": "2026-12-21",
       "status": "",
@@ -340,12 +340,12 @@
       "engine": "Unreal",
       "tier": "premium",
       "translator": "iZEROXP",
-      "version": "1.0",
+      "version": "1.1",
       "testedBuildId": "24403769",
       "pack": {
-        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/whos-at-the-door-1.0.zip",
-        "sha256": "a1e20c1839c746f6d8831b116231c7a86798920ad0435eece2bd003c09b1853c",
-        "size": 3264122
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/whos-at-the-door-1.1.zip",
+        "sha256": "e77e97ec7c225f107ff573cfd8af63bfd62e1934c39eae3e8e86fabbc53f4f2f",
+        "size": 2214739
       },
       "updatedAt": "2026-12-21",
       "status": "",
