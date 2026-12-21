@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T15:07:28+00:00",
+  "generatedAt": "2026-12-21T15:07:58+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -338,13 +338,13 @@
       "steamFolder": "Who's at the door",
       "checkPath": "WhoDoor.exe",
       "engine": "Unreal",
-      "tier": "premium",
+      "tier": "free",
       "translator": "iZEROXP",
       "version": "1.1",
       "testedBuildId": "24403769",
       "pack": {
-        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/whos-at-the-door-1.1.zip",
-        "sha256": "e77e97ec7c225f107ff573cfd8af63bfd62e1934c39eae3e8e86fabbc53f4f2f",
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/whos-at-the-door-1.1/whos-at-the-door-1.1.zip",
+        "sha256": "6f3dbb85760902eb23ea6c78f96f927aa8b68503d9fc9d5649c530af00255dc3",
         "size": 2214739
       },
       "updatedAt": "2026-12-21",
