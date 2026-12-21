@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T14:11:54+00:00",
+  "generatedAt": "2026-12-21T14:19:23+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -165,12 +165,12 @@
       "engine": "Unreal",
       "tier": "free",
       "translator": "iZEROXP",
-      "version": "1.0",
+      "version": "1.1",
       "testedBuildId": "27480471",
       "pack": {
-        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/perceptum-1.0/perceptum-1.0.zip",
-        "sha256": "f059b79e4d0f8f403b7fcdf5452fa2a6105967a7ee9ae4de6ec30a87e32bf872",
-        "size": 2377395
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/perceptum-1.1/perceptum-1.1.zip",
+        "sha256": "0a2ee5d6bc7d84d363ea51abf636e39192c1a74f68ef28bda4841899adca208f",
+        "size": 2379555
       },
       "updatedAt": "2026-12-21",
       "status": "",
