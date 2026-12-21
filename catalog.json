@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T10:52:22+00:00",
+  "generatedAt": "2026-12-21T14:11:54+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -98,6 +98,26 @@
       "status": ""
     },
     {
+      "id": "melisa",
+      "name": "MELISA Demo",
+      "steamAppId": "5814980",
+      "steamFolder": "MELISA Demo",
+      "checkPath": "MELISA (DEMO).exe",
+      "engine": "Unity",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "27512889",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/melisa-1.0/melisa-1.0.zip",
+        "sha256": "1ab4dd7fab737cb0d50e6fc154d12c735cd3c8f7cc6570b8af9b195b923b7b05",
+        "size": 42167255
+      },
+      "updatedAt": "2026-12-21",
+      "status": "",
+      "about": "لعبة رعب نفسي قصيرة عن زيارة منزل صديقك تيري وتسليم ملفات مهمة، لكن الدمية ميليسا ليست مجرد دمية عادية. اقرأ القواعد جيدًا."
+    },
+    {
       "id": "moldrise",
       "name": "MOLDRISE",
       "steamAppId": "4519130",
@@ -137,6 +157,26 @@
       "status": ""
     },
     {
+      "id": "perceptum",
+      "name": "Perceptum Demo",
+      "steamAppId": "5167800",
+      "steamFolder": "Perceptum Demo",
+      "checkPath": "PerceptumDemo.exe",
+      "engine": "Unreal",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "27480471",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/perceptum-1.0/perceptum-1.0.zip",
+        "sha256": "f059b79e4d0f8f403b7fcdf5452fa2a6105967a7ee9ae4de6ec30a87e32bf872",
+        "size": 2377395
+      },
+      "updatedAt": "2026-12-21",
+      "status": "",
+      "about": "تجربة رعب نفسي قصيرة داخل شقة غامضة. استكشف الغرف، اقرأ الملاحظات، وتابع الأحداث النفسية المحيطة بك."
+    },
+    {
       "id": "playrooms",
       "name": "Playrooms",
       "steamAppId": "5037510",
@@ -173,6 +213,26 @@
       },
       "updatedAt": "2026-12-18",
       "status": ""
+    },
+    {
+      "id": "recrewind",
+      "name": "REC REWIND",
+      "steamAppId": "5379260",
+      "steamFolder": "RECREWIND",
+      "checkPath": "REC_REWIND.exe",
+      "engine": "Unreal",
+      "tier": "free",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "26608670",
+      "pack": {
+        "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/recrewind-1.0/recrewind-1.0.zip",
+        "sha256": "bbf4af26c8f901adeadd67d09ba4ca82200a4dbfa2a0056671b98bd87e5d82e0",
+        "size": 5532158
+      },
+      "updatedAt": "2026-12-21",
+      "status": "",
+      "about": "لعبة رعب وغموض بأسلوب التسجيلات القديمة. اكتشف ما حدث للبروفيسور سايمون ووكر وعِش الأحداث من خلال كاميرا الفيديو."
     },
     {
       "id": "smile",
