@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T14:19:23+00:00",
+  "generatedAt": "2026-12-21T14:52:54+00:00",
   "games": [
     {
       "id": "baptiste",
@@ -235,6 +235,26 @@
       "about": "لعبة رعب وغموض بأسلوب التسجيلات القديمة. اكتشف ما حدث للبروفيسور سايمون ووكر وعِش الأحداث من خلال كاميرا الفيديو."
     },
     {
+      "id": "rehaunted",
+      "name": "Rehaunted",
+      "steamAppId": "4538140",
+      "steamFolder": "Rehaunted",
+      "checkPath": "Rehaunted.exe",
+      "engine": "Unreal",
+      "tier": "premium",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "25545613",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/rehaunted-1.0.zip",
+        "sha256": "f0b949f56cb50ce4435fd30cea4cf29cf27f47a8bdc109e8c230546072586f31",
+        "size": 1118004
+      },
+      "updatedAt": "2026-12-21",
+      "status": "",
+      "about": "محقق يدخل منزلًا مسكونًا للتحقيق في جريمة قتل غامضة. افحص الأدلة، اجمع الخيوط، وواجه الحقيقة في لعبة رعب نفسي بوليسية."
+    },
+    {
       "id": "smile",
       "name": "Smile and Work",
       "steamAppId": "3916430",
@@ -290,6 +310,46 @@
       },
       "updatedAt": "2026-12-19",
       "status": ""
+    },
+    {
+      "id": "mortuary-assistant",
+      "name": "The Mortuary Assistant",
+      "steamAppId": "1295920",
+      "steamFolder": "The Mortuary Assistant",
+      "checkPath": "The Mortuary Assistant.exe",
+      "engine": "Unity",
+      "tier": "premium",
+      "translator": "iZEROXP",
+      "version": "2.0",
+      "testedBuildId": "20322967",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/mortuary-assistant-2.0.zip",
+        "sha256": "024e383c3e2a8d8f962667630cc96f7eee2c0893c0c235ec1a13af69425d51c5",
+        "size": 27550816
+      },
+      "updatedAt": "2026-12-21",
+      "status": "",
+      "about": "تعمل مساعدًا في مشرحة ليلًا، تجهّز الجثث وتتابع طقوس التحنيط، لكن شيئًا خارقًا يتربص بك. ترجمة عربية كاملة للواجهات والقصة والملاحظات."
+    },
+    {
+      "id": "whos-at-the-door",
+      "name": "Who's at the Door",
+      "steamAppId": "3690010",
+      "steamFolder": "Who's at the door",
+      "checkPath": "WhoDoor.exe",
+      "engine": "Unreal",
+      "tier": "premium",
+      "translator": "iZEROXP",
+      "version": "1.0",
+      "testedBuildId": "24403769",
+      "pack": {
+        "url": "https://zerox-arabi-api.zerox-arabi-worker.workers.dev/api/premium/whos-at-the-door-1.0.zip",
+        "sha256": "a1e20c1839c746f6d8831b116231c7a86798920ad0435eece2bd003c09b1853c",
+        "size": 3264122
+      },
+      "updatedAt": "2026-12-21",
+      "status": "",
+      "about": "لعبة رعب قصصية قصيرة على شكل زيارات متتابعة. افتح الباب للزائر، وأجب على أسئلته، واكتشف أسرار ما يحدث خلف الأبواب."
     }
   ],
   "mods": [
