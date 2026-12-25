@@ -1,11 +1,11 @@
 {
-  "version": "0.9.6",
-  "notes": "تعريب ستيم كامل بضغطة، وزر تحديث البرنامج فوق البحث، ونافذة وش الجديد بعد كل تحديث.",
-  "pub_date": "2026-12-25T01:20:29Z",
+  "version": "0.9.7",
+  "notes": "التعريب يشتغل بعد تحديث اللعبة، وإزالة أأمن، وزر «اشتغل معك؟»",
+  "pub_date": "2026-12-25T08:21:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdklmV1pBTVk4NmdpTjNSMlY4TVhhaCtxYnNLRXB5dkdvUTJpR1NLUmpITkFENU1TenRlU2ZYSHRPd3Z4MjlRYUQ3NkdmWU9UY1lTcFB1TVdqY3RicndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTYxNjI5CWZpbGU6WmVyb3ggQXJhYmlfMC45LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS42CnpSKzlIZnpJTUV4TTdQS0c5OEc3NDV5b25hRGhVK1Qrc3JyK0lMT3RtN0ltZ3pGbEVxQ3lJUXIyOVhsV1VPNFgySkF6QzR2dlhnVCtHb3ZZSHJZdkR3PT0K",
-      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.6/ZeroxArabi_0.9.6_Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdkUxdWVROTYydkk5c2xGY1pSaHc5ckEzNzdRT1hTdmNBK2hEVXAxRnIwQ3VlMVB1RmlXQnVBTDZQdDhqN054c3pYWUc2TkcvNHJveHoxVi9nWnRxRWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg2OTE0CWZpbGU6WmVyb3ggQXJhYmlfMC45LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS43CnYzR2FyVDJKeE5tamsvZmtKd3hlMXdtMFNTajNlN0ljb0ZWT05sa05OSzd3UXc3WE15WTVGdFQxTGRpRTdaZVYwWlFCSmJlWXUwMEkyN096WWJVRERRPT0K",
+      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.7/ZeroxArabi_0.9.7_Setup.exe"
     }
   }
 }
