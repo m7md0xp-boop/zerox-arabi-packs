@@ -1,11 +1,11 @@
 {
-  "version": "0.9.5",
-  "notes": "كل شي مجاني، وقنوات iZEROXP في الصفحة الرئيسية، وحماية أقوى لملفات ألعابك",
-  "pub_date": "2026-12-23T23:21:59Z",
+  "version": "0.9.6",
+  "notes": "تعريب ستيم كامل بضغطة، وزر تحديث البرنامج فوق البحث، ونافذة وش الجديد بعد كل تحديث.",
+  "pub_date": "2026-12-25T01:20:29Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdk0zQzkvOEFSK1JITUJrSU8rTE1QTGxIZ3M0TnVJeVFVMmtTY1REQThzUTYwdFM1dVhreWVDQXFOclNmQUFKbFBjVko3Vk0zNk1nVWFCNmc5OGhwckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY4MTE5CWZpbGU6WmVyb3ggQXJhYmlfMC45LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS41CjFuYURra2IzWkxyY1N4d0Z0K0lSVWlPOWJURHpvUkRKUTYvbzVLQW5GNTdPMlZFc1R4cWNBNW02K3BFcDQzeXhDU3NzQ3l3M0VWd0ZBTXVTTmxnNURBPT0K",
-      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.5/ZeroxArabi_0.9.5_Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdklmV1pBTVk4NmdpTjNSMlY4TVhhaCtxYnNLRXB5dkdvUTJpR1NLUmpITkFENU1TenRlU2ZYSHRPd3Z4MjlRYUQ3NkdmWU9UY1lTcFB1TVdqY3RicndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTYxNjI5CWZpbGU6WmVyb3ggQXJhYmlfMC45LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS42CnpSKzlIZnpJTUV4TTdQS0c5OEc3NDV5b25hRGhVK1Qrc3JyK0lMT3RtN0ltZ3pGbEVxQ3lJUXIyOVhsV1VPNFgySkF6QzR2dlhnVCtHb3ZZSHJZdkR3PT0K",
+      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.6/ZeroxArabi_0.9.6_Setup.exe"
     }
   }
 }
