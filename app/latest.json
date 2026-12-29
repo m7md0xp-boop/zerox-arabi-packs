@@ -1,11 +1,11 @@
 {
-  "version": "0.9.9",
-  "notes": "التجربة المفتوحة: رابط موقعنا وأغلفة جديدة",
-  "pub_date": "2026-12-29T06:19:25Z",
+  "version": "0.9.10",
+  "notes": "زر دعم تطوير البرنامج (اختياري) في القائمة الجانبية",
+  "pub_date": "2026-12-29T18:30:13Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdk5ib1RGcDV1d0xNMWRwcEozdnZkUmxERjNkdVJMZnBlTkJSbXZSU04wUllTTndHSXY3VnIzWXVRQ09rL2duSTRJL3lOcEZtV1l6anFqblRlNklyTHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI1MTY1CWZpbGU6WmVyb3ggQXJhYmlfMC45LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS45CnhmWEpkNy8wQUprUmlWNnpheStJY1luTm56b0FMcWc3SmZzd2VHb0NxSnRjVTFvQzBHUVNna2NkeGZMTC9hVkViWGs3UFRRY2drRzliWTBMRjNRbkFRPT0K",
-      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.9/ZeroxArabi_0.9.9_Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdk1lczNvYk1sd0UwMHJ6c2JaMkhSREZLZ1F6RzBBQnJtbUpyZmxVVTk0V1FYSTRwRExJUm5ZYkZ4K0NaVjFsZkxBSHFrcFo2Qis5Wk4yVG9NNythNlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY5MDEzCWZpbGU6WmVyb3ggQXJhYmlfMC45LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMTAKUzRydjhZWWl6UVZMVGMyMkxicS9rTDc4WDVXa05UV2JnQ0E3VmhmUFQ2Y1VJNmR4QlNoQzdMWUxHSVQrTlJhcXVIYTlBclJFZjc5VVg1QU9sMGM2QWc9PQo=",
+      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.10/ZeroxArabi_0.9.10_Setup.exe"
     }
   }
 }
