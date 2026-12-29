@@ -1,11 +1,11 @@
 {
-  "version": "0.9.8",
-  "notes": "صور للألعاب اللي مو من ستيم وزر لموقعها الرسمي",
-  "pub_date": "2026-12-26T06:15:08Z",
+  "version": "0.9.9",
+  "notes": "التجربة المفتوحة: رابط موقعنا وأغلفة جديدة",
+  "pub_date": "2026-12-29T06:19:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdkpkUlRFb0VHc3ZrdjBCR0RxaUw2QndOSlJ4VlpWNGVMckpPVUJWRzh1b1NYOElhd0EwZVVLVHJBZVdGb2RqVGJiN3FQS05KbXhhRHdkYjhBSmxlM1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY1NzA4CWZpbGU6WmVyb3ggQXJhYmlfMC45LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS44ClBRZFpNaGRsOUoxelBwTVZyU2E0WXFiZHpJZGU3UkkwVHUyc1Fhd0dWWW0yWXRJWW0yV3ZJbE1SL1lvVmhIK3QvRm9HdmVld2VVbGc4QVdGeGJnYkRRPT0K",
-      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.8/ZeroxArabi_0.9.8_Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdk5ib1RGcDV1d0xNMWRwcEozdnZkUmxERjNkdVJMZnBlTkJSbXZSU04wUllTTndHSXY3VnIzWXVRQ09rL2duSTRJL3lOcEZtV1l6anFqblRlNklyTHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI1MTY1CWZpbGU6WmVyb3ggQXJhYmlfMC45LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS45CnhmWEpkNy8wQUprUmlWNnpheStJY1luTm56b0FMcWc3SmZzd2VHb0NxSnRjVTFvQzBHUVNna2NkeGZMTC9hVkViWGs3UFRRY2drRzliWTBMRjNRbkFRPT0K",
+      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.9/ZeroxArabi_0.9.9_Setup.exe"
     }
   }
 }
