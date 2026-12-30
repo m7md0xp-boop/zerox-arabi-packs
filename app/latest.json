@@ -1,11 +1,11 @@
 {
-  "version": "0.9.10",
-  "notes": "زر دعم تطوير البرنامج (اختياري) في القائمة الجانبية",
-  "pub_date": "2026-12-29T18:30:13Z",
+  "version": "1.0.0",
+  "notes": "1.0 تجريبي: تخفيف الجهاز، مود Raft للكل، علامة يناسب نسختك، صحّح الترجمة، رابط لكل لعبة، واسم صاحب كل تعريب",
+  "pub_date": "2026-12-30T19:52:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdk1lczNvYk1sd0UwMHJ6c2JaMkhSREZLZ1F6RzBBQnJtbUpyZmxVVTk0V1FYSTRwRExJUm5ZYkZ4K0NaVjFsZkxBSHFrcFo2Qis5Wk4yVG9NNythNlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY5MDEzCWZpbGU6WmVyb3ggQXJhYmlfMC45LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMTAKUzRydjhZWWl6UVZMVGMyMkxicS9rTDc4WDVXa05UV2JnQ0E3VmhmUFQ2Y1VJNmR4QlNoQzdMWUxHSVQrTlJhcXVIYTlBclJFZjc5VVg1QU9sMGM2QWc9PQo=",
-      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-0.9.10/ZeroxArabi_0.9.10_Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd0hnZGxpSXhjdkx4WHVDbWwyUFRxaUVkVFRidHNWU3U1ZkVDN2dXSFUvMDdNbEdreTZnQ0NYRlkrblBWT0h6TTV2QmxVckh3b1B3OTVndng1L3dtU1ljQmNsRW5RM2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYwMzQ2CWZpbGU6WmVyb3ggQXJhYmlfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCmM0K2E4YUw5bThVcFpkK0N3L0JZWlptNnIyR1VPUTJiVWFEa2hrZVlzSUdzNnJ3VTRTRldXNnlWSVVFMEdqdUduTlJLM2FPVVZhV0x3Lzc2Rm40bUJBPT0K",
+      "url": "https://github.com/m7md0xp-boop/zerox-arabi-packs/releases/download/app-1.0.0/ZeroxArabi_1.0.0_Setup.exe"
     }
   }
 }
